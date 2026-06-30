@@ -1,0 +1,6 @@
+{
+  "name": "Um'Afrika Seasonings",
+  "description": "A premium, minimalist, and mobile-responsive online store for high-quality Um'Afrika herbs, spice blends, and wellness teas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
